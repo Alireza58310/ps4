@@ -1,0 +1,315 @@
+<!doctype html>
+<html class="landing" lang="fa" dir="rtl" manifest="cache.appcache" data-theme="afterglow">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
+  <meta name="theme-color" content="#080b14">
+  <title>AFTERGLOW // UNIFIED PS4 COMMAND CENTER</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="landing-page">
+  <div class="ambient ambient-a"></div>
+  <div class="ambient ambient-b"></div>
+
+  <!-- TOP NAVIGATION BAR -->
+  <header class="topbar">
+    <a class="brand" href="index.html" aria-label="Afterglow Home">
+      <span class="brand-mark"><i></i><i></i><i></i></span>
+      <span><b>AFTERGLOW</b><small>UNIFIED PS4 HOST SUITE</small></span>
+    </a>
+
+    <div class="top-controls">
+      <div class="status-pill" title="وضعیت تشخیص کنسول">
+        <span class="live-dot"></span>
+        <span id="fwBadge">در حال بررسی مرورگر...</span>
+      </div>
+
+      <div class="status-pill" id="loaderStatusPill" title="وضعیت BinLoader / ElfLoader کنسول">
+        <span class="port-dot" id="portDot"></span>
+        <span id="loaderStatusText">BinLoader: بررسی نشده</span>
+      </div>
+
+      <div class="theme-switcher" aria-label="انتخاب تم ظاهری">
+        <button type="button" class="theme-btn active" data-set-theme="afterglow" title="تم آبی/نئون Afterglow">Cyan</button>
+        <button type="button" class="theme-btn" data-set-theme="vibrant" title="تم بنفش/نئون Vibrant">Vibrant</button>
+        <button type="button" class="theme-btn" data-set-theme="gold" title="تم طلایی Gold Edition">Gold</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="dashboard">
+    <!-- HERO & SYSTEM TELEMETRY -->
+    <section class="hero">
+      <div class="eyebrow"><span class="eyebrow-line"></span> ALL-IN-ONE PS4 EXPLOIT &amp; PAYLOAD HUB <span class="eyebrow-line"></span></div>
+      <h1>مرکز فرماندهی کنسول،<br><em>کامل، سریع و همه‌کاره.</em></h1>
+      <p class="hero-copy">
+        اجرای مستقیم اکسپلویت اختصاصی <b>Afterglow (12.00 – 14.02)</b>، انتخاب نسخه‌های <b>GoldHEN / HEN</b>، ارسال مستقیم <b>۳۵+ پیلود و هوم‌برو</b> از طریق شبکه، و دسترسی یکپارچه به هاب‌های <b>WebKitty</b> و <b>PSPulse</b>.
+      </p>
+
+      <div class="telemetry-bar">
+        <div class="tele-item">
+          <span class="tele-label">DEVICE / USER AGENT</span>
+          <b id="deviceType">در حال شناسایی...</b>
+        </div>
+        <div class="tele-item">
+          <span class="tele-label">CACHE STATUS</span>
+          <b id="cacheTopState">آماده بررسی</b>
+        </div>
+        <div class="tele-item">
+          <span class="tele-label">PS4 TARGET IP</span>
+          <div class="ip-box">
+            <input type="text" id="ps4IpInput" value="127.0.0.1" placeholder="192.168.1.x" aria-label="آی‌پی کنسول PS4">
+            <button type="button" id="scanBtn" class="mini-action-btn" title="تست اتصال یا اسکن شبکه برای یافتن GoldHEN BinLoader">تست / اسکن</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MAIN TABS NAVIGATION -->
+    <nav class="main-tabs" role="tablist" aria-label="بخش‌های پنل">
+      <button type="button" class="tab-btn active" data-tab="tab-jailbreak" role="tab" aria-selected="true">
+        <span class="tab-num">01</span>
+        <span>جیلبریک اصلی (12.00–14.02)</span>
+      </button>
+      <button type="button" class="tab-btn" data-tab="tab-payloads" role="tab" aria-selected="false">
+        <span class="tab-num">02</span>
+        <span>مرکز پیلودها و ابزارها <em class="tab-count" id="payloadTotalBadge">38</em></span>
+      </button>
+      <button type="button" class="tab-btn" data-tab="tab-hubs" role="tab" aria-selected="false">
+        <span class="tab-num">03</span>
+        <span>فریمورهای 5.05–14.02 و هاب‌ها</span>
+      </button>
+      <button type="button" class="tab-btn" data-tab="tab-guide" role="tab" aria-selected="false">
+        <span class="tab-num">04</span>
+        <span>وضعیت کش و راهنمای اجرا</span>
+      </button>
+    </nav>
+
+    <!-- TAB 01: AFTERGLOW CORE JAILBREAK -->
+    <section id="tab-jailbreak" class="selector tab-panel active">
+      <div class="section-heading">
+        <div>
+          <span class="section-kicker">AFTERGLOW KERNEL EXPLOIT // FW 12.00 — 14.02</span>
+          <h2>انتخاب نسخه HEN و اجرای زنجیره اصلی</h2>
+        </div>
+        <span class="choose-hint">میانبر دسته / کیبورد: کلید 1 (HEN) • کلید 2 (GoldHEN)</span>
+      </div>
+
+      <form id="pick" class="pick">
+        <div class="payload-grid">
+          <label class="payload-card">
+            <input type="radio" name="payload" value="hen">
+            <span class="card-inner">
+              <span class="card-top">
+                <span class="card-icon hen-icon">H</span>
+                <span class="radio-ui"></span>
+              </span>
+              <span class="card-name">PS4 HEN <span class="badge-tag blue">PATCHED</span></span>
+              <span class="card-sub">HOMEBREW ENABLER (14.00 FIXED)</span>
+              <span class="card-desc">نسخه اصلاح‌شده <code>hen.bin</code> با آدرس صحیح <code>sceSblPfsSetKeys</code> برای جلوگیری از فریز هنگام اجرای بازی‌ها روی 14.00.</span>
+              <span class="card-foot"><span class="mini-dot"></span> انتخاب حالت PS4 HEN</span>
+            </span>
+          </label>
+
+          <label class="payload-card selected">
+            <input type="radio" name="payload" value="goldhen" checked>
+            <span class="card-inner">
+              <span class="card-top">
+                <span class="card-icon gold-icon">G</span>
+                <span class="radio-ui"></span>
+              </span>
+              <span class="card-name">GoldHEN <span class="badge-tag">پیشنهادی</span></span>
+              <span class="card-sub">FULL GOLD EDITION + KERNEL PATCHES</span>
+              <span class="card-desc">اجرای کامل <code>goldhen.bin</code> همراه با پچ‌های کرنل 12.00 تا 14.02، منوی تنظیمات، FTP و BinLoader روی پورت 9090.</span>
+              <span class="card-foot"><span class="mini-dot"></span> انتخاب حالت GoldHEN</span>
+            </span>
+          </label>
+        </div>
+
+        <div class="options-row">
+          <label class="toggle-chip">
+            <input type="checkbox" id="showLog" checked>
+            <span>نمایش لاگ کامل مراحل اجرا (<code>log=1</code>)</span>
+          </label>
+
+          <label class="toggle-chip">
+            <input type="checkbox" id="autoStart">
+            <span>شروع خودکار پس از ۵ ثانیه</span>
+          </label>
+
+          <a class="toggle-chip link-chip" href="jb.html" title="باز کردن صفحه اجرا بدون پارامتر">
+            <span>باز کردن مستقیم صفحه <code>jb.html</code> ↗</span>
+          </a>
+        </div>
+
+        <div class="action-panel">
+          <div class="action-info">
+            <span class="step-number">GO</span>
+            <span>
+              <b>آماده اجرای زنجیره Afterglow</b>
+              <small>پس از اتمام موفقیت‌آمیز و نمایش پیام پیلود، می‌توانید وارد تب «مرکز پیلودها» شوید.</small>
+            </span>
+          </div>
+          <button id="startBtn" class="start-btn" type="submit">
+            <span>شروع جیلبریک با انتخاب من</span>
+            <b>←</b>
+          </button>
+        </div>
+
+        <div class="status-bar">
+          <p id="count" class="count" aria-live="polite">انتخاب فعلی: GOLDHEN — آماده شروع</p>
+          <p id="cache" class="cache-note" aria-live="polite"></p>
+        </div>
+      </form>
+    </section>
+
+    <!-- TAB 02: DIRECT PAYLOAD LAUNCHER -->
+    <section id="tab-payloads" class="selector tab-panel">
+      <div class="section-heading">
+        <div>
+          <span class="section-kicker">DIRECT PAYLOAD INJECTOR // PORT 9090 (BINLOADER) &amp; 9021 (ELFLDR)</span>
+          <h2>ارسال مستقیم پیلودها، هوم‌بروها، کنترل فن و لینوکس</h2>
+        </div>
+        <span class="choose-hint">ارسال خودکار به آی‌پی تنظیم‌شده در نوار بالا</span>
+      </div>
+
+      <div class="payload-toolbar">
+        <div class="filter-pills" id="categoryFilters">
+          <button type="button" class="filter-btn active" data-cat="all">همه موارد</button>
+          <button type="button" class="filter-btn" data-cat="tools">ابزارهای سیستمی</button>
+          <button type="button" class="filter-btn" data-cat="homebrew">هوم‌برو و نصب‌کننده</button>
+          <button type="button" class="filter-btn" data-cat="fan">کنترل دمای فن</button>
+          <button type="button" class="filter-btn" data-cat="linux">پیلودهای Linux</button>
+          <button type="button" class="filter-btn" data-cat="hen">نسخه‌های GoldHEN / nexHEN</button>
+        </div>
+
+        <div class="search-box">
+          <input type="search" id="payloadSearch" placeholder="جستجوی نام پیلود (مثلاً FTP, Apollo, Linux, Fan)..." aria-label="جستجوی پیلود">
+        </div>
+      </div>
+
+      <div class="custom-upload-bar">
+        <span>ارسال فایل دلخواه خودتان (<code>.bin</code> یا <code>.elf</code>):</span>
+        <div class="upload-controls">
+          <input type="file" id="customPayloadFile" accept=".bin,.elf">
+          <button type="button" id="sendCustomBtn" class="mini-action-btn">ارسال فایل انتخابی</button>
+        </div>
+      </div>
+
+      <div id="payloadSendLog" class="send-console" aria-live="polite">
+        آماده ارسال پیلود — ابتدا GoldHEN یا ElfLoader را روی کنسول فعال کنید، سپس روی هر کارت کلیک کنید.
+      </div>
+
+      <div id="payloadItemsGrid" class="items-grid"></div>
+    </section>
+
+    <!-- TAB 03: ALL FIRMWARES & INTEGRATED HUBS -->
+    <section id="tab-hubs" class="selector tab-panel">
+      <div class="section-heading">
+        <div>
+          <span class="section-kicker">MULTI-FIRMWARE ROUTER &amp; FULL SUITES (FW 4.50 — 14.02)</span>
+          <h2>هاب‌های یکپارچه و دسترسی مستقیم بر اساس نسخه فریمور</h2>
+        </div>
+        <span class="choose-hint">تمام فایل‌ها به‌صورت لوکال روی هاست شما میزبانی می‌شوند</span>
+      </div>
+
+      <div class="hub-cards-grid">
+        <a class="hub-card" href="hubs/webkitty/index.html">
+          <div class="hub-card-head">
+            <span class="hub-badge cyan">WEBKITTY SUITE</span>
+            <span class="hub-fw">FW 4.50 — 14.0x</span>
+          </div>
+          <h3>رابط کامل WebKitty (چندزبانه + تم‌های متنوع)</h3>
+          <p>شامل زنجیره‌های PSFree، Lapse، BadHoist، CSSFontFace، SlopKit، انتخابگر نسخه‌های مختلف GoldHEN و ارسال‌کننده پیشرفته پیلود با رابط گرافیکی کامل.</p>
+          <span class="hub-cta">باز کردن رابط WebKitty ←</span>
+        </a>
+
+        <a class="hub-card" href="hubs/psx8/index.html">
+          <div class="hub-card-head">
+            <span class="hub-badge violet">PSPULSE // PSX8</span>
+            <span class="hub-fw">FW 5.05 — 14.02</span>
+          </div>
+          <h3>هاب چندفریموری PSPulse با طراحی ترمینال</h3>
+          <p>مسیریاب سریع برای کنسول‌های با فریمور قدیمی و جدید همراه با صفحات کش آفلاین مجزا برای هر نسخه فریمور.</p>
+          <span class="hub-cta">باز کردن هاب PSPulse ←</span>
+        </a>
+      </div>
+
+      <div class="fw-matrix">
+        <h3>انتخاب مستقیم صفحه اکسپلویت بر اساس فریمور کنسول:</h3>
+        <div class="fw-grid">
+          <a class="fw-tile" href="hubs/psx8/505/index.html"><b>FW 5.05</b><span>Offline Host + GoldHEN + Tools</span></a>
+          <a class="fw-tile" href="hubs/psx8/672/index.html"><b>FW 6.72</b><span>Offline Host + Leeful/GoldHEN</span></a>
+          <a class="fw-tile" href="hubs/psx8/700/version-selector.html"><b>FW 7.00 — 8.52</b><span>PSFree + Lapse Kernel Chain</span></a>
+          <a class="fw-tile" href="hubs/psx8/900/version-selector.html"><b>FW 9.00 — 9.60</b><span>PSFree + Lapse (بدون نیاز به فلش)</span></a>
+          <a class="fw-tile" href="hubs/psx8/css/version-selector.html"><b>FW 6.00 — 11.02</b><span>CSSFontFace UAF + Lapse</span></a>
+          <a class="fw-tile" href="hubs/psx8/1300/index.html"><b>FW 13.00</b><span>SlopKit / Lapse &amp; Poops Chain</span></a>
+          <a class="fw-tile" href="hubs/psx8/1352/index.html"><b>FW 13.52</b><span>Dedicated 13.52 GoldHEN Host</span></a>
+          <a class="fw-tile highlight" href="index.html"><b>FW 12.00 — 14.02</b><span>Afterglow Core (همین صفحه اصلی)</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 04: OFFLINE CACHE & TROUBLESHOOTING GUIDE -->
+    <section id="tab-guide" class="selector tab-panel">
+      <div class="section-heading">
+        <div>
+          <span class="section-kicker">OFFLINE APPCACHE &amp; DIAGNOSTICS</span>
+          <h2>مدیریت کش آفلاین و راهنمای عیب‌یابی کنسول</h2>
+        </div>
+        <span class="choose-hint">نکات مهم برای پایداری حداکثری روی PS4</span>
+      </div>
+
+      <div class="guide-grid">
+        <div class="guide-card">
+          <h4>۱. استفاده کاملاً آفلاین پس از اولین بازدید</h4>
+          <p>این صفحه دارای فایل <code>cache.appcache</code> با هش اختصاصی فایل‌هاست. به محض باز کردن آدرس در مرورگر PS4، تمام فایل‌های ضروری هسته Afterglow ذخیره می‌شوند و دفعات بعدی حتی با قطع اینترنت هم اجرا می‌شوند.</p>
+          <button type="button" id="forceCacheCheckBtn" class="mini-action-btn">بررسی مجدد بروزرسانی کش آفلاین</button>
+        </div>
+
+        <div class="guide-card">
+          <h4>۲. راهنمای پیام‌های وضعیت در صفحه اجرا (jb.html)</h4>
+          <ul class="guide-list">
+            <li><b>exploit failed - please retry:</b> مشکلی در کرنل ایجاد نشده؛ کافی است مرورگر را ببندید و دوباره باز کنید.</li>
+            <li><b>توقف بیش از ۴۵ ثانیه:</b> اگر صفحه فریز شد، مرورگر را ببندید یا کنسول را ری‌استارت کنید.</li>
+            <li><b>the handles are NOT defused:</b> در این حالت خاص مرورگر را نبندید و مستقیماً کنسول را از منوی Power ری‌استارت (Cold Start) کنید.</li>
+          </ul>
+        </div>
+
+        <div class="guide-card">
+          <h4>۳. ارسال پیلود از کامپیوتر یا موبایل به کنسول</h4>
+          <p>اگر این صفحه را با گوشی یا کامپیوتر باز کرده‌اید، کافی است آی‌پی کنسول PS4 را در کادر بالای صفحه وارد کنید و دکمه <b>تست / اسکن</b> را بزنید تا بتوانید از راه دور پیلودها را به GoldHEN ارسال کنید.</p>
+        </div>
+
+        <div class="guide-card">
+          <h4>۴. فایل‌های استقرار سرور (پوشه deploy/)</h4>
+          <p>برای اجرای روی سرور خانگی یا لوکال، اسکریپت <code>serve.sh</code> (پایتون ۳) در روت و فایل‌های <code>Dockerfile</code>، <code>docker-compose.yml</code> و <code>default.conf</code> (Nginx) در پوشه <code>deploy/</code> آماده استفاده هستند.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="bottom-strip">
+      <div class="strip-item">
+        <span class="strip-icon">⌁</span>
+        <span><b>معماری ماژولار و بدون تداخل</b><small>صفحه <code>jb.html</code> کاملاً ایزوله از استایل‌های اضافی نگه داشته شده است.</small></span>
+      </div>
+      <div class="strip-item">
+        <span class="strip-icon">◇</span>
+        <span><b>آماده بارگذاری مستقیم در روت هاست</b><small>همراه با <code>.htaccess</code> و <code>.nojekyll</code> برای سازگاری کامل.</small></span>
+      </div>
+      <div class="strip-version">
+        <span>UNIFIED SUITE BUILD</span>
+        <b>FW 4.50 — 14.02</b>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <span>AFTERGLOW <i>◆</i> UNIFIED PS4 COMMAND CENTER</span>
+    <span>ALL-IN-ONE HOST SUITE</span>
+  </footer>
+
+  <script src="payloads-catalog.js"></script>
+  <script src="launch.js"></script>
+</body>
+</html>
