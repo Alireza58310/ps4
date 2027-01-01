@@ -1,38 +1,86 @@
-# PS4 Host (9.00 - 14.05)
+<div align="center">
 
-Static WebKit jailbreak host for **PS4 9.00 - 14.05** loading **GoldHEN v2.4b19** (9.00 - 14.04) and **GoldHEN v2.4b19.3** (14.05), with offline AppCache support.
+# 🎮 ALIREZA HOST
+### ✦ پنل اختصاصی جیلبریک PS4 ✦
 
-## Live Host
+[![پنل آنلاین](https://img.shields.io/badge/🌐_پنل_آنلاین-ورود-00C2FF?style=for-the-badge)](https://alireza58310.github.io/ps4/)
+[![نسخه شخصی‌سازی](https://img.shields.io/badge/نسخه-ALIREZA%20EDITION-8A5CFF?style=for-the-badge)]
+[![زبان](https://img.shields.io/badge/زبان-فارسی-20C997?style=for-the-badge)]
 
-https://x-f1reball-x.github.io/ps4-jb/
+**اینجا مرکز فرماندهی PS4 توئه!**  
+یک رابط اختصاصی و فارسی برای دسترسی راحت‌تر به میزبان اصلی جیلبریک.
 
-1. Power on the console (not Rest Mode).
-2. Open the link above in the PS4 browser.
-3. Press **Start** and wait for GoldHEN to load.
+</div>
 
-After the first load, files are cached offline automatically.
+---
 
-**14.05 offline tip:** Caching the main page alone is not enough. Press **Start** once while online so the 14.05 page caches too, then exit and turn off internet. Offline runs finish in 7-9 seconds (online takes 83 seconds).
+## 🚀 ورود به پنل
 
-## PS4 Pro
+<div align="center">
 
-**PS4 Pro on firmware 14.04 is currently not supported.**
+### [⚡ ورود به ALIREZA HOST](https://alireza58310.github.io/ps4/)
 
-On PS4 Pro 14.04 the jailbreak gets through the WebKit (userland) stage, but then stops in Stage 1 (`host/js/stages/01_fire_bh.js`), which plans the DMEM memory layout for the kernel exploit. The planner needs one candidate (`q`) that has both the free prime blocks and a free gate block it requires. On the tested PS4 Pro the free DMEM blocks and the free gate region fall into different `q` ranges that never overlap, including after the extended Pro fallback and the multi-slab search, so no valid plan exists for this memory map.
+</div>
 
-When that happens, Stage 1 halts safely at its DMEM checks ("NOTHING fired, no pool opened") instead of running an unverified exploit path, and GoldHEN is not loaded. A full cold boot and disconnecting USB drives did not change the memory map. The optional manual DMEM release (`pro_dmem_manual=1`) is experimental and has not been tested. PS4 Pro support on 14.04 is still under investigation.
+پنل را با مرورگر کنسول یا دستگاهی که به آن دسترسی دارد باز کن. برای اجرای فرآیند، از گزینه‌ی **«اجرای Host اصلی»** داخل پنل استفاده کن؛ صفحه‌ی شخصی‌سازی‌شده نقش داشبورد و راهنما را دارد و اجرای واقعی از موتور اصلی پروژه انجام می‌شود.
 
-On 9.00 - 14.02, PS4 Pro uses a different exploit path: the Wobkot chain with the Afterglow kernel exploit (`host/src/`), which does not use the 14.04 DMEM planner. This path is not affected by the DMEM issue above and has been tested on PS4 Pro.
+## 🧭 راهنمای سریع
 
-## Credits
+| مرحله | کار |
+|:--:|---|
+| ① | کنسول را روشن کن و از حالت Rest Mode خارج شو. |
+| ② | مرورگر PS4 را باز کن و وارد [سایت رسمی پنل](https://alireza58310.github.io/ps4/) شو. |
+| ③ | گزینه‌ی **اجرای Host اصلی** را انتخاب کن. |
+| ④ | طبق پیام‌های روی صفحه صبر کن تا نتیجه مشخص شود؛ هنگام اجرا صفحه را نبند. |
+| ⑤ | پس از نمایش موفقیت، وضعیت GoldHEN را از منوی کنسول بررسی کن. |
 
-- **ufm42** - Wobkot (9.00 - 14.02)
-- **SaudiDos** - 14.04 exploit
-- **Mansour (mansoor0x)** - 14.04 kernel work & 14.05 exploit
-- **THE GAMING MASTER (gm13j)** - 14.05 host files
-- **SiSTR0 / GoldHEN team** - GoldHEN
-- **X-F1REBALL-X** - host & UI
+> ⚠️ نتیجه‌ی اجرا به نسخه‌ی سیستم‌عامل، مدل کنسول، وضعیت مرورگر و سازگاری فایل‌های میزبان بستگی دارد. هیچ تضمینی برای موفقیت روی همه‌ی دستگاه‌ها وجود ندارد.
 
-## License
+## 🧩 داخل بسته چه خبر است؟
 
-AGPL-3.0. See `LICENSE`. For consoles you own.
+- 🏠 **داشبورد اختصاصی:** صفحه‌ی شروع و دسترسی سریع.
+- 🎯 **موتور اصلی Host:** فایل‌های اجرایی و مسیرهای اصلی پروژه.
+- 🛠️ **تنظیمات و Payloadها:** دسترسی به بخش‌های واقعی موجود در Host.
+- 📡 **اجرای محلی:** امکان میزبانی فایل‌ها از کامپیوتر در شبکه‌ی محلی.
+- 💾 **کش آفلاین:** فایل‌های کش پروژه برای استفاده‌ی آفلاین پس از بارگذاری اولیه؛ پشتیبانی آن به مرورگر PS4 وابسته است.
+
+## 🖥️ اجرای محلی در ویندوز
+
+1. فایل ZIP را کامل از حالت فشرده خارج کن.
+2. در صورت نیاز، فایل `start-host.ps1` را از پوشه‌ی اصلی پروژه اجرا کن.
+3. آدرس شبکه‌ای که برنامه نمایش می‌دهد را در مرورگر PS4 وارد کن.
+4. کامپیوتر و کنسول باید به یک شبکه‌ی محلی متصل باشند.
+
+اگر ویندوز اجرای اسکریپت را محدود کرد، تنظیمات امنیتی سیستم را بی‌دلیل غیرفعال نکن؛ ابتدا خطا را بررسی کن.
+
+## 📴 استفاده آفلاین
+
+برای آماده‌سازی کش، بار اول پنل و Host را در حالت آنلاین باز کن و اجازه بده بارگذاری کامل شود. شاخه‌ی مخصوص Firmware 14.05 نیز طبق ساختار پروژه نیاز دارد در اولین مرتبه، هنگام آنلاین بودن وارد Host شوی و یک بار **Start** را اجرا کنی.
+
+**نکته:** AppCache فناوری قدیمی مرورگر است. کش شدن کامل و اجرای آفلاین روی همه‌ی نسخه‌های مرورگر PS4 تضمین‌شده نیست؛ حتماً پیش از اتکا به حالت آفلاین آن را روی دستگاه خودت آزمایش کن.
+
+## 🎨 درباره نسخه ALIREZA EDITION
+
+این بسته با نام **ALIREZA HOST** دارای صفحات راهنما و رابط کاربری فارسی و شخصی‌سازی‌شده است. شخصی‌سازی ظاهری، نام‌گذاری صفحات و مستندات این نسخه از هویت مستقل خود برخوردارند؛ اما فایل‌های فنی و موتور اصلی پروژه، متعلق به پدیدآورندگان اصلی خود هستند.
+
+## 📜 مجوز و حقوق استفاده
+
+- **موتور اصلی، کدها و اجزای پروژه‌ی بالادستی:** تابع مجوز اصلی درج‌شده در فایل `LICENSE` (AGPL-3.0) و حقوق صاحبان آن‌ها هستند. متن مجوز اصلی بدون تغییر حفظ شده است.
+- **نام و هویت ALIREZA HOST، متن‌های فارسی و طراحی اختصاصی این بسته:** با عنوان «شخصی‌سازی ALIREZA HOST» ارائه می‌شوند. بازنشر این هویت و طراحی به‌نام خودتان یا حذف انتساب آن مجاز نیست؛ برای استفاده‌ی مستقل از برند و طراحی، اجازه‌ی صاحب این شخصی‌سازی را بگیرید.
+- این یادداشت شخصی‌سازی، مجوز اصلی کدهای بالادستی را تغییر نمی‌دهد و جایگزین آن نیست.
+
+## 🤝 اعتبار سازندگان
+
+تمام اعتبار فنی و حقوق مربوط به کدهای اصلی، اکسپلویت‌ها، Payloadها و GoldHEN برای توسعه‌دهندگان و پروژه‌های اصلی محفوظ است. برای جزئیات دقیق، فایل `LICENSE` و مستندات موجود در پوشه‌ی `host` را ببین.
+
+---
+
+<div align="center">
+
+### 💙 ساخته‌شده با حال‌وهوای اختصاصی ALIREZA HOST
+
+**PS4 • Persian UI • Custom Edition**
+
+[🌐 باز کردن سایت](https://alireza58310.github.io/ps4/)
+
+</div>

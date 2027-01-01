@@ -1,23 +1,40 @@
-ALIREZA HOST - Integrated package
+╔══════════════════════════════════════════════╗
+║              🎮  ALIREZA HOST                ║
+║          راهنمای نسخه اختصاصی فارسی          ║
+╚══════════════════════════════════════════════╝
 
-Open index.html for the personalized dashboard.
-home.html is the personalized launcher. The actual jailbreak engine is host/index.html.
-settings.html links to the real settings/history panel inside the host.
-running.html explains the actual execution stages; live progress is displayed by host/index.html.
+🌐 سایت جیلبریک:
+https://alireza58310.github.io/ps4/
 
-Offline cache:
-- Root cache.appcache covers the personalized pages and theme CSS.
-- host/cache.appcache covers the original host engine and payload files.
-- On firmware 14.05, while online, open the host and press Start once so the 14.05 branch can cache too.
-- AppCache is legacy browser technology; offline use depends on PS4 browser support and successful initial cache completion.
+✦ شروع سریع
+1) کنسول را روشن کن و از Rest Mode خارج شو.
+2) مرورگر PS4 را باز کن و آدرس بالا را وارد کن.
+3) از داشبورد، «اجرای Host اصلی» را بزن.
+4) تا پایان فرآیند و نمایش نتیجه، صفحه را نبند.
+5) بعد از موفقیت، وضعیت GoldHEN را در منوی کنسول بررسی کن.
 
-Browser close:
-- After confirmed success, the host makes a best-effort window.close() call after 2.5 seconds.
-- The PS4 browser may block script-initiated closing of a top-level page. If blocked, the success screen remains and the browser must be closed manually.
+✦ اجرای محلی در ویندوز
+- ZIP را کامل Extract کن.
+- فایل start-host.ps1 را از پوشه اصلی اجرا کن.
+- آدرس شبکه‌ای نمایش‌داده‌شده را در مرورگر PS4 باز کن.
+- کنسول و کامپیوتر باید در یک شبکه باشند.
 
-Local Windows host:
-  Run start-host.ps1 from this project folder.
-  Open the printed http://LAN-IP:8080/ URL in the PS4 browser.
-  The server now serves the project root, so the personalized dashboard and host/ engine are both available.
+✦ کش و حالت آفلاین
+بار اول، پنل و Host را آنلاین باز کن و اجازه بده بارگذاری کامل شود.
+برای شاخه Firmware 14.05 نیز طبق ساختار پروژه، یک بار در حالت آنلاین
+وارد Host شو و Start را اجرا کن تا فایل‌های آن شاخه فرصت کش شدن داشته باشند.
+AppCache قدیمی است و آفلاین بودن روی همه مرورگرهای PS4 تضمین نمی‌شود.
 
-Original exploit/payload files and the 14.05 branch are preserved; no exploit logic was rewritten.
+✦ نکته‌های مهم
+- این رابط فارسی و شخصی‌سازی‌شده است؛ اجرای واقعی از موتور اصلی Host انجام می‌شود.
+- سازگاری به Firmware، مدل کنسول و وضعیت مرورگر بستگی دارد.
+- هنگام اجرا صفحه را نبند و فایل‌های پوشه host را جابه‌جا نکن.
+- این بسته روی کنسول واقعی در همه شرایط آزمایش نشده است.
+
+✦ مجوز
+کدها و اجزای فنی پروژه اصلی تابع LICENSE اصلی (AGPL-3.0) هستند.
+نام ALIREZA HOST، طراحی رابط و متن‌های فارسی این نسخه، هویت شخصی‌سازی‌شده
+این بسته‌اند؛ آن‌ها را بدون اجازه به نام خود بازنشر نکن.
+این یادداشت هیچ تغییری در مجوز کدهای اصلی ایجاد نمی‌کند.
+
+💙 ALIREZA HOST | نسخه اختصاصی فارسی
