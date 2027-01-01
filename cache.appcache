@@ -1,0 +1,15 @@
+CACHE MANIFEST
+# ALIREZA HOST personalized UI - rev 1
+
+CACHE:
+./
+./index.html
+./home.html
+./settings.html
+./running.html
+./README-FA.html
+./_theme.css
+./host/index.html
+
+NETWORK:
+*
